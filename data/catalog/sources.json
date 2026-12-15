@@ -1,0 +1,169 @@
+[
+  {
+    "id": "unt-ahk",
+    "title": "Akha Language Resource",
+    "url": "https://digital.library.unt.edu/explore/collections/AHKLR/",
+    "languages": [
+      "ahk"
+    ],
+    "kind": "archive",
+    "notes": "เสียงและเอกสารภาคสนามเชียงราย; ตรวจสิทธิรายชิ้น",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "unt-lhu",
+    "title": "James A. Matisoff Collection",
+    "url": "https://digital.library.unt.edu/explore/collections/JAMAT/",
+    "languages": [
+      "lhu"
+    ],
+    "kind": "archive",
+    "notes": "เสียงและข้อความภาคสนามภาคเหนือ; ตรวจสิทธิรายชิ้น",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "akha-dk",
+    "title": "Akha Language and Texts",
+    "url": "https://akha.dk/",
+    "languages": [
+      "ahk"
+    ],
+    "kind": "archive",
+    "notes": "รายการและลิงก์เอกสารภาษาอาข่า",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "heidelberg",
+    "title": "University of Heidelberg — The Language of the Akha",
+    "url": "https://www.uni-heidelberg.de/uniarchiv/wider_en.html",
+    "languages": [
+      "ahk"
+    ],
+    "kind": "archive",
+    "notes": "ข้อมูลโครงการอนุรักษ์เสียงและรายการคำ",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "omni",
+    "title": "Meta Omnilingual ASR",
+    "url": "https://github.com/facebookresearch/omnilingual-asr",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "kind": "model",
+    "notes": "โค้ดและโมเดล Apache 2.0; สิทธิ corpus ต้องตรวจแยก",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "omni-benchmark",
+    "title": "Omnilingual ASR 7B reported results",
+    "url": "https://github.com/facebookresearch/omnilingual-asr/blob/main/per_language_results_table_7B_llm_asr.csv",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "kind": "benchmark",
+    "notes": "ผลผู้พัฒนา ไม่ใช่ผลทดสอบในไทย",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "mms-asr",
+    "title": "Meta MMS ASR",
+    "url": "https://huggingface.co/facebook/mms-1b-all",
+    "languages": [
+      "ahk",
+      "lhu"
+    ],
+    "kind": "model",
+    "notes": "CC BY-NC 4.0; ไม่ใช่ commercial default",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "mms-ahk",
+    "title": "Meta MMS Akha TTS",
+    "url": "https://huggingface.co/facebook/mms-tts-ahk",
+    "languages": [
+      "ahk"
+    ],
+    "kind": "model",
+    "notes": "CC BY-NC 4.0",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "mms-lhu",
+    "title": "Meta MMS Lahu TTS",
+    "url": "https://huggingface.co/facebook/mms-tts-lhu",
+    "languages": [
+      "lhu"
+    ],
+    "kind": "model",
+    "notes": "CC BY-NC 4.0",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "unesco",
+    "title": "UNESCO Global Roadmap for Multilingualism",
+    "url": "https://www.unesco.org/en/global-roadmap-multilingualism",
+    "languages": [],
+    "kind": "policy",
+    "notes": "แนวทางพหุภาษาในยุคดิจิทัล",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "care",
+    "title": "CARE Principles for Indigenous Data Governance",
+    "url": "https://www.gida-global.org/careprinciples",
+    "languages": [],
+    "kind": "policy",
+    "notes": "หลักธรรมาภิบาลข้อมูลชุมชน",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "whisper",
+    "title": "OpenAI Whisper",
+    "url": "https://github.com/openai/whisper",
+    "languages": [],
+    "kind": "model",
+    "notes": "เปรียบเทียบภาษาไทย/จีน ไม่อ้างว่ารองรับอาข่าลาหู่โดยตรง",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "omni-7b-ahk",
+    "language_id": "ahk",
+    "model_id": "omni-llm-7b",
+    "source_id": "omni-benchmark",
+    "training_hours": 21.8,
+    "cer_percent": 1.2,
+    "scope": "developer_reported",
+    "local_test": false
+  },
+  {
+    "id": "omni-7b-lhu",
+    "language_id": "lhu",
+    "model_id": "omni-llm-7b",
+    "source_id": "omni-benchmark",
+    "training_hours": 33.4,
+    "cer_percent": 1.1,
+    "scope": "developer_reported",
+    "local_test": false
+  },
+  {
+    "id": "omni-7b-lis",
+    "language_id": "lis",
+    "model_id": "omni-llm-7b",
+    "source_id": "omni-benchmark",
+    "training_hours": 36.7,
+    "cer_percent": 2.7,
+    "scope": "developer_reported",
+    "local_test": false
+  }
+]

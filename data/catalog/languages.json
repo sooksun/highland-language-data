@@ -1,0 +1,10 @@
+[
+  {"id":"ahk","name_th":"อาข่า","name_en":"Akha","iso639_3":"ahk","script":"Latn","asr_code":"ahk_Latn","phase":"pilot","notes":"ตรวจสอบระบบเขียนและสำเนียงท้องถิ่นร่วมกับชุมชน"},
+  {"id":"lhu","name_th":"ลาหู่","name_en":"Lahu","iso639_3":"lhu","script":"Latn","asr_code":"lhu_Latn","phase":"pilot","notes":"เก็บ metadata สำเนียงและระบบเขียนแยก"},
+  {"id":"lis","name_th":"ลีซู","name_en":"Lisu","iso639_3":"lis","script":"Lisu","asr_code":"lis_Lisu","phase":"expansion","notes":"ต้องตรวจสอบสำเนียงและอักษรในพื้นที่"},
+  {"id":"yunnan-local","name_th":"จีนยูนนาน (สำเนียงท้องถิ่น)","name_en":"Local Yunnan Chinese","iso639_3":null,"script":null,"asr_code":null,"phase":"expansion","notes":"รหัสภายในโครงการ ไม่ใช่ ISO; ต้องจำแนกสำเนียงกับเจ้าของภาษา"},
+  {"id":"ksw","name_th":"ปกาเกอะญอ","name_en":"S'gaw Karen","iso639_3":"ksw","script":null,"asr_code":null,"phase":"research","notes":"สำรวจความต้องการและการรองรับโมเดล"},
+  {"id":"hmong-local","name_th":"ม้ง","name_en":"Hmong (local varieties)","iso639_3":null,"script":null,"asr_code":null,"phase":"research","notes":"ต้องระบุภาษาย่อยก่อนกำหนดรหัส"},
+  {"id":"ium","name_th":"เมี่ยน","name_en":"Iu Mien","iso639_3":"ium","script":null,"asr_code":null,"phase":"research","notes":"สำรวจรูปแบบเขียน"},
+  {"id":"lua-local","name_th":"ลัวะ","name_en":"Lua (local varieties)","iso639_3":null,"script":null,"asr_code":null,"phase":"research","notes":"ต้องจำแนกภาษาย่อยก่อนกำหนดรหัส"}
+]

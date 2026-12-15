@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Reviewed public linguistic record",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["id","language_id","kind","text","source_id","license","release_id"],
+ "properties":{
+  "id":{"type":"string","minLength":1},
+  "language_id":{"type":"string","minLength":1},
+  "kind":{"enum":["lexicon","parallel_sentence"]},
+  "text":{"type":"string","minLength":1},
+  "thai_translation":{"type":"string"},
+  "script":{"type":"string"},
+  "dialect":{"type":"string"},
+  "source_id":{"type":"string","minLength":1},
+  "license":{"type":"string","minLength":1},
+  "release_id":{"type":"string","minLength":1}
+ }
+}

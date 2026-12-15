@@ -1,0 +1,1 @@
+CSV headers only. Store filled templates privately; do not commit records, audio links, pseudonyms or consent refs until publication clearance is verified. Split must be train/dev/test, assigned by speaker for audio. Empty means not yet labeled; never invent translations.

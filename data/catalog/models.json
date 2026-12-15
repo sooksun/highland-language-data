@@ -1,0 +1,88 @@
+[
+  {
+    "id": "omni-ctc-300m-v2",
+    "source_id": "omni",
+    "task": "asr",
+    "license": "Apache-2.0",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "inference_vram_gib_est": 2,
+    "status": "candidate"
+  },
+  {
+    "id": "omni-ctc-1b-v2",
+    "source_id": "omni",
+    "task": "asr",
+    "license": "Apache-2.0",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "inference_vram_gib_est": 3,
+    "status": "candidate"
+  },
+  {
+    "id": "omni-ctc-3b-v2",
+    "source_id": "omni",
+    "task": "asr",
+    "license": "Apache-2.0",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "inference_vram_gib_est": 8,
+    "status": "candidate"
+  },
+  {
+    "id": "omni-llm-7b",
+    "source_id": "omni",
+    "task": "asr",
+    "license": "Apache-2.0",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "inference_vram_gib_est": null,
+    "status": "candidate"
+  },
+  {
+    "id": "mms-1b-all",
+    "source_id": "mms-asr",
+    "task": "asr",
+    "license": "CC-BY-NC-4.0",
+    "languages": [
+      "ahk",
+      "lhu"
+    ],
+    "inference_vram_gib_est": null,
+    "status": "research_only"
+  },
+  {
+    "id": "mms-tts-ahk",
+    "source_id": "mms-ahk",
+    "task": "tts",
+    "license": "CC-BY-NC-4.0",
+    "languages": [
+      "ahk"
+    ],
+    "inference_vram_gib_est": null,
+    "status": "research_only"
+  },
+  {
+    "id": "mms-tts-lhu",
+    "source_id": "mms-lhu",
+    "task": "tts",
+    "license": "CC-BY-NC-4.0",
+    "languages": [
+      "lhu"
+    ],
+    "inference_vram_gib_est": null,
+    "status": "research_only"
+  }
+]
