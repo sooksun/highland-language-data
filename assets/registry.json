@@ -1,0 +1,625 @@
+[
+  {
+    "id": "omni-ctc-300m-v2",
+    "repo": "hf-audio/omniasr-ctc-300m-v2",
+    "repo_type": "model",
+    "revision": "fb9c4942543c9f3dbfa09df7d448618dd47cd1b5",
+    "license": "apache-2.0",
+    "policy": "permissive_model",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 19433,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 1073,
+        "lfs_sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 200,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 1303983984,
+        "lfs_sha256": "e44d0377a3b259fe3bad3843b5a0e324f5131666f5c4b09e47d4df9bdd5cf358"
+      },
+      {
+        "path": "processor_config.json",
+        "bytes": 298,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 453320,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 377,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 152363,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 1304611048
+  },
+  {
+    "id": "omni-ctc-1b-v2",
+    "repo": "hf-audio/omniasr-ctc-1b-v2",
+    "repo_type": "model",
+    "revision": "9e5b822cfca5bdbb03d8a0d42ff736189e15f5b2",
+    "license": "apache-2.0",
+    "policy": "permissive_model",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 19423,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 1073,
+        "lfs_sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 200,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 3902801784,
+        "lfs_sha256": "0e01db42fe37ee6fc60b69652e0c92433ce94b79009a2bf98735f783f3bab897"
+      },
+      {
+        "path": "processor_config.json",
+        "bytes": 298,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 453320,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 377,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 3903276475
+  },
+  {
+    "id": "omni-ctc-3b-v2",
+    "repo": "hf-audio/omniasr-ctc-3b-v2",
+    "repo_type": "model",
+    "revision": "e7483763385b84177e31d6c211ba6e95b3be1688",
+    "license": "apache-2.0",
+    "policy": "permissive_model",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 19423,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 1073,
+        "lfs_sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 200,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 12325722536,
+        "lfs_sha256": "7a90b7745fe668cc13c9611eaaae1e696c2fbffff1bb33986f6fcc161409de3f"
+      },
+      {
+        "path": "processor_config.json",
+        "bytes": 298,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 453320,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 377,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 12326197227
+  },
+  {
+    "id": "omni-llm-7b-v2",
+    "repo": "hf-audio/omniasr-llm-7b-v2",
+    "repo_type": "model",
+    "revision": "fb443900ac5b6eb2596459d3499657eb28690801",
+    "license": "apache-2.0",
+    "policy": "permissive_model",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 24063,
+        "lfs_sha256": null
+      },
+      {
+        "path": "chat_template.jinja",
+        "bytes": 644,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 1718,
+        "lfs_sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 18904,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 31247849880,
+        "lfs_sha256": "904d4b1c1ace4ae3b97dd234bb8c12c9f9f5caeb0ea1dde1b793ec4228e9a2d4"
+      },
+      {
+        "path": "processor_config.json",
+        "bytes": 473,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 780676,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 42833,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 31248719191
+  },
+  {
+    "id": "mms-1b-all",
+    "repo": "facebook/mms-1b-all",
+    "repo_type": "model",
+    "revision": "3d33597edbdaaba14a8e858e2c8caa76e3cec0cd",
+    "license": "cc-by-nc-4.0",
+    "policy": "research_only",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 14886,
+        "lfs_sha256": null
+      },
+      {
+        "path": "adapter.ahk.safetensors",
+        "bytes": 8808780,
+        "lfs_sha256": "a67aa2f7ac8cd8c567004c2dbc9d1a0b77749bb30497be56e08f39c06743d4c1"
+      },
+      {
+        "path": "adapter.lhu.safetensors",
+        "bytes": 8819028,
+        "lfs_sha256": "bc48c99c3c48ebd09b41ce4bba29a55f59b3a909a589ba3dc2a6627786ab696d"
+      },
+      {
+        "path": "adapter.lis.safetensors",
+        "bytes": 8936896,
+        "lfs_sha256": "c99942fd598cf9ea21988a791d5e48c8fe1d0f696a17a35ff05255acc0b68cb5"
+      },
+      {
+        "path": "config.json",
+        "bytes": 2040,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 3859521128,
+        "lfs_sha256": "0f1d95ce43d27e03d5d8dd56c697c805460f967c793dd2cbec2e8e8012deda98"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "bytes": 254,
+        "lfs_sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 96,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 397,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 1340148,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocabs/ahk.txt",
+        "bytes": 227,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocabs/lhu.txt",
+        "bytes": 244,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocabs/lis.txt",
+        "bytes": 485,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 3887444609
+  },
+  {
+    "id": "mms-tts-ahk",
+    "repo": "facebook/mms-tts-ahk",
+    "repo_type": "model",
+    "revision": "df54c7ad212d0b52103e2b2370985276dc835360",
+    "license": "cc-by-nc-4.0",
+    "policy": "research_only",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 3969,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 1641,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 145221368,
+        "lfs_sha256": "0eaa6ced4cdd7dff92153ae004d8ca4792246c61460a88ebc870c789e615cf0f"
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 47,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 287,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 326,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 145227638
+  },
+  {
+    "id": "mms-tts-lhu",
+    "repo": "facebook/mms-tts-lhu",
+    "repo_type": "model",
+    "revision": "41fb1495cd497dd7de550edb107e5b25d0f9719a",
+    "license": "cc-by-nc-4.0",
+    "policy": "research_only",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 3969,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 1641,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 145222904,
+        "lfs_sha256": "111f5753e7995c9661b1ab64daa1c639b56905f14b692ff27662fc1509c42ca2"
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 47,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 287,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 349,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 145229197
+  },
+  {
+    "id": "mms-tts-lis",
+    "repo": "facebook/mms-tts-lis",
+    "repo_type": "model",
+    "revision": "353a2e86319f0d8e2f4895de81e56c84449da4f4",
+    "license": "cc-by-nc-4.0",
+    "policy": "research_only",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 3969,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 1641,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 145240568,
+        "lfs_sha256": "c845f3c9af0820887953a6c04c7ad2dc95023dad4f7d2495abc9069ab9617e35"
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 49,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 289,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 687,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 145247203
+  },
+  {
+    "id": "whisper-large-v3-turbo",
+    "repo": "openai/whisper-large-v3-turbo",
+    "repo_type": "model",
+    "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+    "license": "mit",
+    "policy": "permissive_model",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 21196,
+        "lfs_sha256": null
+      },
+      {
+        "path": "added_tokens.json",
+        "bytes": 34648,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 1256,
+        "lfs_sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 3772,
+        "lfs_sha256": null
+      },
+      {
+        "path": "merges.txt",
+        "bytes": 493869,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 1617824864,
+        "lfs_sha256": "542566a422ae4f3fd23f1ba11add198fca01bbf82e66e6a2857b3f608b1eb9d1"
+      },
+      {
+        "path": "normalizer.json",
+        "bytes": 52666,
+        "lfs_sha256": null
+      },
+      {
+        "path": "preprocessor_config.json",
+        "bytes": 340,
+        "lfs_sha256": null
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 2186,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 2710337,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 282843,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 1036558,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 1622464535
+  },
+  {
+    "id": "qwen2.5-7b-instruct",
+    "repo": "Qwen/Qwen2.5-7B-Instruct",
+    "repo_type": "model",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "license": "apache-2.0",
+    "policy": "permissive_model",
+    "files": [
+      {
+        "path": "LICENSE",
+        "bytes": 11343,
+        "lfs_sha256": null
+      },
+      {
+        "path": "README.md",
+        "bytes": 6240,
+        "lfs_sha256": null
+      },
+      {
+        "path": "config.json",
+        "bytes": 663,
+        "lfs_sha256": null
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 243,
+        "lfs_sha256": null
+      },
+      {
+        "path": "merges.txt",
+        "bytes": 1671839,
+        "lfs_sha256": null
+      },
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "bytes": 3945441440,
+        "lfs_sha256": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7"
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "bytes": 3864726352,
+        "lfs_sha256": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185"
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "bytes": 3864726424,
+        "lfs_sha256": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5"
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "bytes": 3556377672,
+        "lfs_sha256": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "bytes": 27752,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 7031645,
+        "lfs_sha256": null
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 7305,
+        "lfs_sha256": null
+      },
+      {
+        "path": "vocab.json",
+        "bytes": 2776833,
+        "lfs_sha256": null
+      }
+    ],
+    "total_bytes": 15242805751
+  },
+  {
+    "id": "omni-llm-7b",
+    "repo": "facebook/omniASR-LLM-7B",
+    "repo_type": "model",
+    "revision": "4b0bada258b398cb7e6c5b3a6ed5448fb914385b",
+    "license": "apache-2.0",
+    "policy": "reference_only",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 7980,
+        "lfs_sha256": null
+      },
+      {
+        "path": "omniASR-LLM-7B.pt",
+        "bytes": 31205087103,
+        "lfs_sha256": "2dd335727bf1cdb8910e824b456d77a6c2cad4d8994d48bef5ce5193cf846d72"
+      },
+      {
+        "path": "omniASR_tokenizer_v7.model",
+        "bytes": 87607,
+        "lfs_sha256": "52f25c7e63b4cb0b27e7fedac9ac79b913a19a815656e5cafa99310ce911e165"
+      }
+    ],
+    "total_bytes": 31205182690
+  },
+  {
+    "id": "fineweb2-pilot",
+    "repo": "HuggingFaceFW/fineweb-2",
+    "repo_type": "dataset",
+    "revision": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+    "license": "odc-by",
+    "policy": "private_review_only",
+    "files": [
+      {
+        "path": "data/ahk_Latn/test/000_00000.parquet",
+        "bytes": 12701,
+        "lfs_sha256": "72b294b24426d1e2b75885ddb8ab033454f5b71b51086eb90d40ef516f9a402a"
+      },
+      {
+        "path": "data/ahk_Latn/train/000_00000.parquet",
+        "bytes": 483003,
+        "lfs_sha256": "59fb0563e10285ef40e283e01e06b55dd961218a010409ede542ffbfbb183b64"
+      },
+      {
+        "path": "data/lhu_Latn/train/000_00000.parquet",
+        "bytes": 543241,
+        "lfs_sha256": "9f010bb5d42e6a729710666e4de3663df8290076e13cccf7b1d542b17b26330b"
+      },
+      {
+        "path": "data/lis_Lisu/train/000_00000.parquet",
+        "bytes": 12900,
+        "lfs_sha256": "19b05585567e8dfd4a2b3fc8ddb1c559f3814f8dc23a00f93cf9086b17ae35d5"
+      }
+    ],
+    "total_bytes": 1051845
+  },
+  {
+    "id": "finepdfs-pilot",
+    "repo": "HuggingFaceFW/finepdfs",
+    "repo_type": "dataset",
+    "revision": "220bac3acbf07789502c621d2d33952f51ac7f86",
+    "license": "odc-by",
+    "policy": "private_review_only",
+    "files": [
+      {
+        "path": "data/ahk_Latn/train/000_00000.parquet",
+        "bytes": 1143706,
+        "lfs_sha256": "993cf685df5530f31d5a4c0411e11629aa308d906f272ded84cb693df973a4dd"
+      },
+      {
+        "path": "data/lhu_Latn/train/000_00000.parquet",
+        "bytes": 574898,
+        "lfs_sha256": "d732cee7aa2adb20855e764350c941dfd60b332576652317ebf51623499f7efd"
+      },
+      {
+        "path": "data/lis_Lisu/train/000_00000.parquet",
+        "bytes": 13424,
+        "lfs_sha256": "749c218c85ea525c9bd96edde7121fbc51a5d2eef1318ff1aa4b1426015a5a87"
+      }
+    ],
+    "total_bytes": 1732028
+  }
+]

@@ -1,0 +1,42 @@
+LAHU_2{ST.BURMESE-LOLO|Sino-Tibetan,Tibeto-Burman,Ngwi-Burmese,Ngwi,Central@Sino-Tibetan,Burmo-Qiangic,Lolo-Burmese,Loloish,Lahoid}
+ 1   20.00   98.17      591300   lah   lhu
+1 I	Na //
+2 you	no //
+3 we	Nax3 //
+11 one	te //
+12 two	ni //
+18 person	Ch~o //
+19 fish	Na //
+21 dog	ph~3 //
+22 louse	Se //
+23 tree	si, si CE //
+25 leaf	oph~a, aph~a //
+28 skin	og3 //
+30 blood	si //
+31 bone	omuku //
+34 horn	okh~o //
+39 ear	napo //
+40 eye	mE, mESi //
+41 nose	naqh~o //
+43 tooth	Ci //
+44 tongue	xatE //
+47 knee	kh~3ciqu //
+48 hand	laSE //
+51 breast	Cu //
+53 liver	oSE //
+54 drink	do //
+57 see	ni //
+58 hear	na //
+61 die	si //
+66 come	la //
+72 sun	muni //
+74 star	m3k3 //
+75 water	ika //
+77 stone	xap3 //
+82 fire	ami //
+85 path	Zaqo //
+86 mountain	qh~o //
+92 night	takh~3 //
+95 full	bi //
+96 new	osi //
+100 name	omE //

@@ -1,0 +1,5 @@
+# ASJP v21 — external lexical reference (CC BY 4.0)
+
+Original plain-text wordlists retrieved 2026-12-15 from https://asjp.clld.org; preserved in raw/. wordlists.csv is a field-level transformation of those texts, not a new dictionary. English gloss and ASJP transcription are preserved; the ASJP notation is a phonetic coding convention, **not** necessarily local written spelling. Thai gloss intentionally blank. Do not treat as community-approved or as ASR/TTS training text without language review. No local speaker data.
+
+Attribution: Wichmann, Søren, Eric W. Holman, Cecil H. Brown, Matthew S. Dryer, and Qibin Ran (eds.). 2025. The ASJP Database (version 21). DOI: https://doi.org/10.5281/zenodo.16736409. License https://creativecommons.org/licenses/by/4.0/. Original entries and individual bibliography are linked in manifest.json and CSV source_url; preserve these notices when reusing. Changes: parse concept number, English gloss and ASJP form; assign Highland reference ID and review_status; no translation or spelling correction. Source dialect/location can differ from Thailand.

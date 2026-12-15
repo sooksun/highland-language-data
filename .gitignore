@@ -21,3 +21,5 @@ consents/
 __pycache__/
 .venv/
 node_modules/
+# External weights/corpora are materialized on a private server, not Git.
+asset-cache/

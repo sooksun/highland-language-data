@@ -1,7 +1,7 @@
 [
   {
     "id": "omni-ctc-300m-v2",
-    "source_id": "omni",
+    "source_id": "omni-transformers",
     "task": "asr",
     "license": "Apache-2.0",
     "languages": [
@@ -14,7 +14,7 @@
   },
   {
     "id": "omni-ctc-1b-v2",
-    "source_id": "omni",
+    "source_id": "omni-transformers",
     "task": "asr",
     "license": "Apache-2.0",
     "languages": [
@@ -27,7 +27,7 @@
   },
   {
     "id": "omni-ctc-3b-v2",
-    "source_id": "omni",
+    "source_id": "omni-transformers",
     "task": "asr",
     "license": "Apache-2.0",
     "languages": [
@@ -84,5 +84,47 @@
     ],
     "inference_vram_gib_est": null,
     "status": "research_only"
+  },
+  {
+    "id": "omni-llm-7b-v2",
+    "source_id": "omni-transformers",
+    "task": "asr",
+    "license": "Apache-2.0",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "inference_vram_gib_est": null,
+    "status": "candidate"
+  },
+  {
+    "id": "mms-tts-lis",
+    "source_id": "mms-lis",
+    "task": "tts",
+    "license": "CC-BY-NC-4.0",
+    "languages": [
+      "lis"
+    ],
+    "inference_vram_gib_est": null,
+    "status": "research_only"
+  },
+  {
+    "id": "whisper-large-v3-turbo",
+    "source_id": "whisper",
+    "task": "asr",
+    "license": "MIT",
+    "languages": [],
+    "inference_vram_gib_est": null,
+    "status": "candidate"
+  },
+  {
+    "id": "qwen2.5-7b-instruct",
+    "source_id": "qwen",
+    "task": "llm",
+    "license": "Apache-2.0",
+    "languages": [],
+    "inference_vram_gib_est": null,
+    "status": "candidate"
   }
 ]

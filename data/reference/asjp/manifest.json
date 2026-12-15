@@ -1,0 +1,51 @@
+[
+  {
+    "wordlist": "AKHA",
+    "language_id": "ahk",
+    "rows": 38,
+    "sha256": "d67431ff9fa32b30c4f0ef9203bacd60730ba4d7b9b3775a89068de9f9075304",
+    "download_url": "https://asjp.clld.org/languages/AKHA.txt"
+  },
+  {
+    "wordlist": "HMONG_DAW",
+    "language_id": "mww",
+    "rows": 34,
+    "sha256": "c3c26ac36491ab10b9dd2501f450d4e21bc605a6914b00b670f4f4d9dbde998b",
+    "download_url": "https://asjp.clld.org/languages/HMONG_DAW.txt"
+  },
+  {
+    "wordlist": "LAHU",
+    "language_id": "lhu",
+    "rows": 93,
+    "sha256": "af83282257ec6913324fd39531763a71680e4e4582644eca3faf74a2e39d3f15",
+    "download_url": "https://asjp.clld.org/languages/LAHU.txt"
+  },
+  {
+    "wordlist": "LAHU_2",
+    "language_id": "lhu",
+    "rows": 40,
+    "sha256": "e5b838f5bb7b3010f8f8b60b650abbeb1fd2aa23c9ffa78ea41a090c31cc5808",
+    "download_url": "https://asjp.clld.org/languages/LAHU_2.txt"
+  },
+  {
+    "wordlist": "LISU",
+    "language_id": "lis",
+    "rows": 38,
+    "sha256": "d4b6b7641f8ead927744c661ba876f5b2f33fe8db44a5b712012b3adfe0b4526",
+    "download_url": "https://asjp.clld.org/languages/LISU.txt"
+  },
+  {
+    "wordlist": "MIAN_YUNNAN_BAIYANBIAN",
+    "language_id": "ium",
+    "rows": 31,
+    "sha256": "913ff2f2228d4420221830d104b6e5cf49537dc2cb0e5967c6cd3cbc666fbc39",
+    "download_url": "https://asjp.clld.org/languages/MIAN_YUNNAN_BAIYANBIAN.txt"
+  },
+  {
+    "wordlist": "YAO",
+    "language_id": "ium",
+    "rows": 38,
+    "sha256": "bd5ad38754b72ef462938a702d996df503c0d24b6fea9d9fe912dabd235a6273",
+    "download_url": "https://asjp.clld.org/languages/YAO.txt"
+  }
+]

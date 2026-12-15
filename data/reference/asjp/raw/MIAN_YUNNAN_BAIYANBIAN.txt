@@ -1,0 +1,33 @@
+MIAN_YUNNAN_BAIYANBIAN{HM.MIENIC|Hmong-Mien,Mienic,Mian-Jin@Hmong-Mien,Mienic,Mien-Mun}
+ 1   22.74  103.28      826400   mie   ium
+1 I	b3u coN //
+3 we	bw3 //
+11 one	la pye //
+12 two	7i //
+18 person	myen //
+19 fish	byau //
+21 dog	Cu //
+22 louse	tam //
+23 tree	dyaN //
+25 leaf	nam //
+28 skin	dop //
+30 blood	cyam //
+39 ear	n nam //
+40 eye	n ciN //
+41 nose	byut coN //
+43 tooth	5a //
+47 knee	cau bo gai //
+48 hand	pw3 //
+51 breast	5o //
+53 liver	Lan //
+57 see	maN pwat //
+61 die	tai //
+72 sun	ba Nwai //
+74 star	Lei //
+75 water	w3m //
+77 stone	la pye //
+82 fire	t3u //
+85 path	Cau //
+86 mountain	k3n, Ce coN //
+92 night	luN mwaN //
+100 name	bw3 //

@@ -165,5 +165,215 @@
     "training_rights": "unverified",
     "redistribution_rights": "unverified",
     "reviewed_on": "2026-12-15"
+  },
+  {
+    "id": "asjp-akha",
+    "title": "ASJP wordlist AKHA",
+    "url": "https://asjp.clld.org/languages/AKHA",
+    "languages": [
+      "ahk"
+    ],
+    "kind": "lexical_reference",
+    "notes": "CC-BY allows reuse subject to attribution; not approved local orthography; community review pending",
+    "access": "bundled_reference",
+    "training_rights": "allowed",
+    "redistribution_rights": "allowed",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "asjp-hmong_daw",
+    "title": "ASJP wordlist HMONG_DAW",
+    "url": "https://asjp.clld.org/languages/HMONG_DAW",
+    "languages": [
+      "mww"
+    ],
+    "kind": "lexical_reference",
+    "notes": "CC-BY allows reuse subject to attribution; not approved local orthography; community review pending",
+    "access": "bundled_reference",
+    "training_rights": "allowed",
+    "redistribution_rights": "allowed",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "asjp-lahu",
+    "title": "ASJP wordlist LAHU",
+    "url": "https://asjp.clld.org/languages/LAHU",
+    "languages": [
+      "lhu"
+    ],
+    "kind": "lexical_reference",
+    "notes": "CC-BY allows reuse subject to attribution; not approved local orthography; community review pending",
+    "access": "bundled_reference",
+    "training_rights": "allowed",
+    "redistribution_rights": "allowed",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "asjp-lahu_2",
+    "title": "ASJP wordlist LAHU_2",
+    "url": "https://asjp.clld.org/languages/LAHU_2",
+    "languages": [
+      "lhu"
+    ],
+    "kind": "lexical_reference",
+    "notes": "CC-BY allows reuse subject to attribution; not approved local orthography; community review pending",
+    "access": "bundled_reference",
+    "training_rights": "allowed",
+    "redistribution_rights": "allowed",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "asjp-lisu",
+    "title": "ASJP wordlist LISU",
+    "url": "https://asjp.clld.org/languages/LISU",
+    "languages": [
+      "lis"
+    ],
+    "kind": "lexical_reference",
+    "notes": "CC-BY allows reuse subject to attribution; not approved local orthography; community review pending",
+    "access": "bundled_reference",
+    "training_rights": "allowed",
+    "redistribution_rights": "allowed",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "asjp-mian_yunnan_baiyanbian",
+    "title": "ASJP wordlist MIAN_YUNNAN_BAIYANBIAN",
+    "url": "https://asjp.clld.org/languages/MIAN_YUNNAN_BAIYANBIAN",
+    "languages": [
+      "ium"
+    ],
+    "kind": "lexical_reference",
+    "notes": "CC-BY allows reuse subject to attribution; not approved local orthography; community review pending",
+    "access": "bundled_reference",
+    "training_rights": "allowed",
+    "redistribution_rights": "allowed",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "asjp-yao",
+    "title": "ASJP wordlist YAO",
+    "url": "https://asjp.clld.org/languages/YAO",
+    "languages": [
+      "ium"
+    ],
+    "kind": "lexical_reference",
+    "notes": "CC-BY allows reuse subject to attribution; not approved local orthography; community review pending",
+    "access": "bundled_reference",
+    "training_rights": "allowed",
+    "redistribution_rights": "allowed",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "fineweb2",
+    "title": "FineWeb2 language-specific web corpus",
+    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "kind": "text_dataset",
+    "notes": "Database ODC-BY; underlying text rights and language quality require item-level review; no raw redistribution",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15",
+    "license": "ODC-BY-1.0"
+  },
+  {
+    "id": "finepdfs",
+    "title": "FinePDFs language-specific PDF corpus",
+    "url": "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "kind": "text_dataset",
+    "notes": "Database ODC-BY; PDF-derived text rights and language quality require item-level review; no raw redistribution",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15",
+    "license": "ODC-BY-1.0"
+  },
+  {
+    "id": "omni-corpus",
+    "title": "Meta Omnilingual ASR Corpus",
+    "url": "https://huggingface.co/datasets/facebook/omnilingual-asr-corpus",
+    "languages": [],
+    "kind": "speech_dataset",
+    "notes": "CC BY 4.0; queried configs, no ahk/lhu/lis matching config found; not a verified source of pilot speech",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "fleurs",
+    "title": "Google FLEURS",
+    "url": "https://huggingface.co/datasets/google/fleurs",
+    "languages": [],
+    "kind": "speech_dataset",
+    "notes": "Thai and Mandarin comparison only; not a verified Akha or Lahu corpus",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "omni-transformers",
+    "title": "Hugging Face Transformers Omnilingual ASR v2",
+    "url": "https://huggingface.co/hf-audio/omniasr-ctc-300m-v2",
+    "languages": [
+      "ahk",
+      "lhu",
+      "lis"
+    ],
+    "kind": "model",
+    "notes": "Transformers conversion; use pinned revisions and safetensors; Apache 2.0",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "mms-lis",
+    "title": "Meta MMS Lisu TTS",
+    "url": "https://huggingface.co/facebook/mms-tts-lis",
+    "languages": [
+      "lis"
+    ],
+    "kind": "model",
+    "notes": "Research only; noncommercial",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15",
+    "license": "CC-BY-NC-4.0"
+  },
+  {
+    "id": "qwen",
+    "title": "Qwen2.5-7B-Instruct",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+    "languages": [],
+    "kind": "model",
+    "notes": "Candidate text model/RAG; no verified Akha/Lahu fluency",
+    "access": "link_only",
+    "training_rights": "unverified",
+    "redistribution_rights": "unverified",
+    "reviewed_on": "2026-12-15",
+    "license": "Apache-2.0"
   }
 ]

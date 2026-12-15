@@ -7,3 +7,5 @@
 - Publication requires explicit publication rights, source license, community approval and privacy review. Unknown rights default to restricted. Third-party models have separate license constraints.
 - CARE: https://www.gida-global.org/careprinciples
 - No bulk download, scraping or import until rights verified item by item. No claim of ownership of third-party corpora.
+
+External ASJP CC BY 4.0 lexical reference is bundled with attribution as external reference, not locally approved training/published dictionary. Do not conflate dataset license with community review or individual source-text rights. FineWeb/PDF raw contents remain in private review cache.

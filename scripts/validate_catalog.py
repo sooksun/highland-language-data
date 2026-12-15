@@ -10,7 +10,8 @@ def indexed(items):
 def validate():
     langs=indexed(load('languages')); sources=indexed(load('sources')); models=indexed(load('models')); benchmarks=indexed(load('benchmarks'))
     for source in sources.values():
-        if not source['url'].startswith('https://') or source['access']!='link_only': raise ValueError('Unsafe source')
+        if not source['url'].startswith('https://') or source['access'] not in ('link_only','bundled_reference'): raise ValueError('Unsafe source')
+        if source['access']=='bundled_reference' and (source.get('license')!='CC-BY-4.0' or source['redistribution_rights']!='allowed'): raise ValueError('Unlicensed bundled reference')
         if not set(source['languages']) <= langs.keys(): raise ValueError('Unknown language')
     for model in models.values():
         if model['source_id'] not in sources or not set(model['languages']) <= langs.keys(): raise ValueError('Unknown model references')
